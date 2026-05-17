@@ -1,0 +1,5 @@
+{
+  "train": 1968,
+  "test": 432,
+  "split": "80/20 group-wise (unseen templates in test)"
+}

@@ -1,0 +1,4 @@
+name,accuracy,precision,recall,f1,params
+LogisticRegression+TF-IDF,0.9212962962962963,0.9212962962962963,0.9212962962962963,0.9212962962962963,{'max_features': 8000}
+BiLSTM,0.9675925925925926,0.969515065913371,0.9675925925925926,0.9675291539092172,"{'epochs': 6, 'batch_size': 32, 'max_len': 80, 'lstm_units': 64, 'dropout': 0.3}"
+TextCNN,0.9143518518518519,0.9227927195197052,0.9143518518518519,0.9137339707452007,"{'epochs': 6, 'batch_size': 32, 'max_len': 80, 'filters': 128, 'dropout': 0.3}"

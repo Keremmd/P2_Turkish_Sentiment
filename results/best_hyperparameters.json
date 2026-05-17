@@ -1,0 +1,14 @@
+{
+  "best_hyperparameters": {
+    "experiment": "cfg_2",
+    "model": "BiLSTM",
+    "epochs": 6,
+    "batch_size": 32,
+    "lstm_units": 64,
+    "dropout": 0.3,
+    "accuracy": 0.9467592592592593,
+    "f1": 0.9466868773714738,
+    "final_train_loss": 8.776181493885815e-05,
+    "final_val_loss": 1.8339724192628637e-06
+  }
+}

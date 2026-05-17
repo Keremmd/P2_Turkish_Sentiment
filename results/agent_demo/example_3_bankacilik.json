@@ -1,0 +1,57 @@
+{
+  "scenario": "bankacilik",
+  "input": "Mobil uygulama hızlı ve güvenli, müşteri temsilcisi çok ilgili.",
+  "prediction": {
+    "label": "positive",
+    "confidence": 0.883,
+    "score": 0.1111,
+    "explanation": "Duygu: positive. Pozitif/negatif sözlük isabetleri 1/0. Ek düzeltme gerekmedi."
+  },
+  "report": "## Duygu Analizi Raporu\n- **Tarih:** 2026-05-17 15:00\n- **Senaryo:** bankacilik\n- **Yorum:** Mobil uygulama hızlı ve güvenli, müşteri temsilcisi çok ilgili.\n- **Sonuç:** Olumlu (güven: %88.3)\n- **Açıklama:** Duygu: positive. Pozitif/negatif sözlük isabetleri 1/0. Ek düzeltme gerekmedi.\n",
+  "trace": [
+    {
+      "sender": "Koordinatör",
+      "role": "Orchestration & quality control",
+      "content": "Senaryo: bankacilik. İş planı: VeriToplayıcı → metni doğrula | Önİşlemci → temizle ve özellik çıkar | ModelAjanı → duygu tahmini | Analist → güven ve açıklama | RaporAjanı → kullanıcı raporu",
+      "metadata": {
+        "step": "plan"
+      }
+    },
+    {
+      "sender": "VeriToplayıcı",
+      "role": "Input validation & normalization",
+      "content": "Girdi alındı (63 karakter). Kaynak: kullanıcı yorumu.",
+      "metadata": {
+        "length": 63
+      }
+    },
+    {
+      "sender": "Önİşlemci",
+      "role": "Text cleaning & feature extraction",
+      "content": "Temiz metin hazır. Özellikler: {\"token_count\": 9, \"positive_lexicon_hits\": 1, \"negative_lexicon_hits\": 0, \"exclamation_count\": 0}",
+      "metadata": {}
+    },
+    {
+      "sender": "ModelAjanı",
+      "role": "Sentiment inference",
+      "content": "Tahmin: positive (güven=0.88, skor=0.1111)",
+      "metadata": {}
+    },
+    {
+      "sender": "Analist",
+      "role": "Reasoning, self-correction, explanation",
+      "content": "Duygu: positive. Pozitif/negatif sözlük isabetleri 1/0. Ek düzeltme gerekmedi.",
+      "metadata": {
+        "self_corrected": false
+      }
+    },
+    {
+      "sender": "RaporAjanı",
+      "role": "Human-readable report generation",
+      "content": "Kullanıcı raporu üretildi.",
+      "metadata": {
+        "report_chars": 287
+      }
+    }
+  ]
+}

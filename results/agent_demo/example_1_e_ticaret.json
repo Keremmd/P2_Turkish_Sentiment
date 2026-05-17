@@ -1,0 +1,57 @@
+{
+  "scenario": "e_ticaret",
+  "input": "Kulaklık sesi harika ama kargo üç gün gecikti!!! Yine de tavsiye ederim.",
+  "prediction": {
+    "label": "positive",
+    "confidence": 0.95,
+    "score": 0.1667,
+    "explanation": "Duygu: positive. Pozitif/negatif sözlük isabetleri 2/0. Ek düzeltme gerekmedi."
+  },
+  "report": "## Duygu Analizi Raporu\n- **Tarih:** 2026-05-17 15:00\n- **Senaryo:** e_ticaret\n- **Yorum:** Kulaklık sesi harika ama kargo üç gün gecikti!!! Yine de tavsiye ederim.\n- **Sonuç:** Olumlu (güven: %95.0)\n- **Açıklama:** Duygu: positive. Pozitif/negatif sözlük isabetleri 2/0. Ek düzeltme gerekmedi.\n",
+  "trace": [
+    {
+      "sender": "Koordinatör",
+      "role": "Orchestration & quality control",
+      "content": "Senaryo: e_ticaret. İş planı: VeriToplayıcı → metni doğrula | Önİşlemci → temizle ve özellik çıkar | ModelAjanı → duygu tahmini | Analist → güven ve açıklama | RaporAjanı → kullanıcı raporu",
+      "metadata": {
+        "step": "plan"
+      }
+    },
+    {
+      "sender": "VeriToplayıcı",
+      "role": "Input validation & normalization",
+      "content": "Girdi alındı (72 karakter). Kaynak: kullanıcı yorumu.",
+      "metadata": {
+        "length": 72
+      }
+    },
+    {
+      "sender": "Önİşlemci",
+      "role": "Text cleaning & feature extraction",
+      "content": "Temiz metin hazır. Özellikler: {\"token_count\": 12, \"positive_lexicon_hits\": 2, \"negative_lexicon_hits\": 0, \"exclamation_count\": 3}",
+      "metadata": {}
+    },
+    {
+      "sender": "ModelAjanı",
+      "role": "Sentiment inference",
+      "content": "Tahmin: positive (güven=0.95, skor=0.1667)",
+      "metadata": {}
+    },
+    {
+      "sender": "Analist",
+      "role": "Reasoning, self-correction, explanation",
+      "content": "Duygu: positive. Pozitif/negatif sözlük isabetleri 2/0. Ek düzeltme gerekmedi.",
+      "metadata": {
+        "self_corrected": false
+      }
+    },
+    {
+      "sender": "RaporAjanı",
+      "role": "Human-readable report generation",
+      "content": "Kullanıcı raporu üretildi.",
+      "metadata": {
+        "report_chars": 295
+      }
+    }
+  ]
+}

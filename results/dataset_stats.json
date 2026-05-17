@@ -1,0 +1,13 @@
+{
+  "samples": 2400,
+  "classes": 2,
+  "class_names": [
+    "negative",
+    "positive"
+  ],
+  "avg_chars": 61,
+  "class_distribution": {
+    "positive": 1209,
+    "negative": 1191
+  }
+}

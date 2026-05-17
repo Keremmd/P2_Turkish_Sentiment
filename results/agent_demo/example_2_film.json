@@ -1,0 +1,57 @@
+{
+  "scenario": "film",
+  "input": "Film sıkıcıydı, oyunculuk zayıf, param boşa gitti.",
+  "prediction": {
+    "label": "neutral",
+    "confidence": 0.52,
+    "score": 0.0,
+    "explanation": "Duygu: neutral. Pozitif/negatif sözlük isabetleri 0/0. Ek düzeltme gerekmedi."
+  },
+  "report": "## Duygu Analizi Raporu\n- **Tarih:** 2026-05-17 15:00\n- **Senaryo:** film\n- **Yorum:** Film sıkıcıydı, oyunculuk zayıf, param boşa gitti.\n- **Sonuç:** Nötr (güven: %52.0)\n- **Açıklama:** Duygu: neutral. Pozitif/negatif sözlük isabetleri 0/0. Ek düzeltme gerekmedi.\n",
+  "trace": [
+    {
+      "sender": "Koordinatör",
+      "role": "Orchestration & quality control",
+      "content": "Senaryo: film. İş planı: VeriToplayıcı → metni doğrula | Önİşlemci → temizle ve özellik çıkar | ModelAjanı → duygu tahmini | Analist → güven ve açıklama | RaporAjanı → kullanıcı raporu",
+      "metadata": {
+        "step": "plan"
+      }
+    },
+    {
+      "sender": "VeriToplayıcı",
+      "role": "Input validation & normalization",
+      "content": "Girdi alındı (50 karakter). Kaynak: kullanıcı yorumu.",
+      "metadata": {
+        "length": 50
+      }
+    },
+    {
+      "sender": "Önİşlemci",
+      "role": "Text cleaning & feature extraction",
+      "content": "Temiz metin hazır. Özellikler: {\"token_count\": 7, \"positive_lexicon_hits\": 0, \"negative_lexicon_hits\": 0, \"exclamation_count\": 0}",
+      "metadata": {}
+    },
+    {
+      "sender": "ModelAjanı",
+      "role": "Sentiment inference",
+      "content": "Tahmin: neutral (güven=0.52, skor=0.0000)",
+      "metadata": {}
+    },
+    {
+      "sender": "Analist",
+      "role": "Reasoning, self-correction, explanation",
+      "content": "Duygu: neutral. Pozitif/negatif sözlük isabetleri 0/0. Ek düzeltme gerekmedi.",
+      "metadata": {
+        "self_corrected": false
+      }
+    },
+    {
+      "sender": "RaporAjanı",
+      "role": "Human-readable report generation",
+      "content": "Kullanıcı raporu üretildi.",
+      "metadata": {
+        "report_chars": 265
+      }
+    }
+  ]
+}
